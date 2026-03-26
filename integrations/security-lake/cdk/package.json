@@ -38,7 +38,7 @@
     "aws-cdk-lib": "2.215.0",
     "aws-sdk": "^2.1470.0",
     "constructs": "^10.3.0",
-    "yaml": "^2.3.2"
+    "yaml": "^2.8.3"
   },
   "engines": {
     "node": ">=18.0.0"
